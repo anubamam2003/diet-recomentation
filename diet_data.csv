@@ -1,0 +1,14 @@
+Food,Calories,Protein,Carbs,Fat,Type
+Oats,150,5,27,3,Weight Loss
+Brown Rice,215,5,45,2,Weight Gain
+Eggs,155,13,1,11,Muscle Gain
+Grilled Chicken,250,30,0,5,Muscle Gain
+Salad,100,2,10,1,Weight Loss
+Banana Shake,300,8,50,5,Weight Gain
+Food,Calories,Protein,Carbs,Fat,Category
+Rice,200,4,45,1,High Calorie
+Peanut Butter,300,8,10,25,High Calorie
+Eggs,150,12,1,10,Balanced
+Chicken Breast,250,30,0,5,Balanced
+Salad,100,2,15,1,Low Carb
+Grilled Fish,180,25,0,5,Low Carb
